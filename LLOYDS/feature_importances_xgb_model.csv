@@ -1,0 +1,21 @@
+Feature,Importance
+num__Total_Transactions,0.07383418
+cat__MaritalStatus_Divorced,0.0654851
+num__Unresolved_Count,0.06536503
+cat__ServiceUsage_Website,0.058852363
+cat__MaritalStatus_Single,0.05882233
+num__Complaint_Count,0.05759573
+num__LoginFrequency,0.057006113
+cat__MaritalStatus_Married,0.05329243
+num__Total_Amount_Spent,0.052329466
+num__Age,0.05120282
+num__Avg_Transaction_Amount,0.050048802
+cat__IncomeLevel_High,0.049548626
+cat__ServiceUsage_Online Banking,0.04877679
+cat__IncomeLevel_Low,0.044227943
+cat__Gender_F,0.043229315
+cat__MaritalStatus_Widowed,0.041883916
+cat__IncomeLevel_Medium,0.04044949
+num__Total_Interactions,0.03959077
+cat__ServiceUsage_Mobile App,0.036824763
+cat__Gender_M,0.011634075
